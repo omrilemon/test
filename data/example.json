@@ -1,0 +1,5 @@
+{
+  "name": "Sample",
+  "description": "Example JSON data",
+  "items": ["alpha", "beta", "gamma"]
+}
